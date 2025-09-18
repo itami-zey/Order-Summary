@@ -1,0 +1,164 @@
+* {
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+body {
+    text-align:center;
+    display:flex;
+    flex-direction:column;
+    justify-content: center;
+    align-items:center;
+    font-family:"Red Hat Display", sans-serif;
+    font-size:16px;
+    line-height:1.5;
+    height:auto;
+    min-height:100vh;
+    background-color:hsl(225, 100%, 98%);
+    background-image:url(pattern-background-mobile.svg);
+    background-repeat:no-repeat;
+    background-size:100% 200px;
+    overflow-x:hidden;
+}
+.container {
+    background-color:white;
+    border-radius:25px;
+    box-shadow:0 5px 10px 10px hsl(225, 100%, 94%);
+    width:80%;
+    height:auto;
+    margin:2.5rem auto;
+    padding-bottom:0.5rem;
+}
+.image1 {
+    width:100%;
+    border-top-left-radius:25px;
+    border-top-right-radius:25px;
+}
+h1 {
+    font-weight:900;
+    font-size:1.5rem;
+    margin:1rem;
+}
+.text p {
+    color:hsl(224, 23%, 55%);
+    font-size:1rem;
+    margin:1rem;
+    font-weight:500;
+}
+h1, .plan {
+    color:hsl(223, 47%, 23%);
+}
+.payment-plan {
+    display:flex;
+    background-color:hsl(225, 100%, 98%);
+    border-radius:10px;
+    margin:1.7rem 1rem;
+    padding:1rem;
+    align-items:center;
+    width:90%;
+}
+.text2 {
+    display:flex;
+    flex-direction: column;
+    text-align:left;
+    align-items:flex-start;
+    flex-wrap: nowrap;
+    margin: auto 1rem;
+}
+.icon1 {
+    width:2.8rem;
+    height:2.8rem;
+}
+.plan {
+    font-weight:900;
+    font-size:0.9rem;
+}
+.price {
+    color:hsl(224, 23%, 55%);
+    font-weight:500;
+    font-size:0.9rem;
+}
+a {
+    font-weight:700;
+    font-size:0.9rem;
+    margin:auto 0 auto auto;
+    color:hsl(245, 75%, 52%);
+    cursor:pointer;
+} 
+.option {
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+}
+.proceed {
+    background-color:hsl(245, 75%, 52%);
+    color:hsl(225, 100%, 94%);
+    border-radius:10px;
+    padding:1rem;
+    cursor:pointer;
+    box-shadow:0 5px 20px 5px hsl(245, 75%, 52%, 0.3);
+    width:85%;
+    font-size:1rem;
+    line-height:1;
+    font-weight:700;
+    border:1px solid hsl(223, 47%, 23%);
+} 
+.cancel {
+    color:hsl(224, 23%, 55%);
+    background-color:transparent;
+    font-weight:700;
+    cursor:pointer;
+    margin-top:1.5rem;
+    border:none;
+    font-size:1.1rem;
+    margin-bottom:1rem;
+    line-height:1;
+}
+a:hover, a:focus, a:active {
+    text-decoration:none;
+    color:hsla(245, 75%, 52%, 0.7);
+}
+.proceed:hover, .proceed:focus, .proceed:active {
+    background-color:hsla(245, 75%, 52%, 0.7);
+}
+.cancel:hover, .cancel:focus, .cancel:active {
+    color:hsl(223, 47%, 23%);
+    transform:scale(0.75, 0.75);
+}
+@media screen and (min-width:768px) {
+    body {
+        background-image:url(pattern-background-desktop.svg);
+        background-size:contain;
+        background-color:hsl(225, 100%, 98%);
+    }
+    .container {
+        width:55%;
+    }
+    h1 {
+        font-size:1.8rem;
+        margin-left:1.5rem;
+        margin-right:1.5rem;
+    }
+    .text p {
+        font-size:1rem;
+        margin-left:2rem;
+        margin-right:2rem;
+    }
+    .payment-plan {
+        width:80%;
+        margin:2rem auto;
+
+    }
+    .proceed {
+        font-size:1rem;
+        margin:1rem;
+        width:80%;
+        margin-bottom:0;
+        margin-top:0;
+    }
+    .cancel {
+        font-size:0.9rem;
+        margin-bottom:2rem;
+    }
+}
